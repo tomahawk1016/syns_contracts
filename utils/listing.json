@@ -1,9 +1,9 @@
 {
-  "assetContract": "0x74aee17B744d9A3bE0Bea6e8789053A75bA33A11",
-  "tokenId": 1,
-  "startTime": 1665899582,
-  "secondsUntilEndTime": 86400,
+  "assetContract": "0x79c88Fdf83E010e0Dd363Dc94c6E92750e2BDbf3",
+  "tokenId": 0,
+  "startSale": 1665975241,
+  "listingDuration": 86400,
   "quantityToList": 1,
   "currencyToAccept": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
-  "buyoutPricePerToken": 150000000000
+  "buyoutPricePerToken": 20000000000000
 }
